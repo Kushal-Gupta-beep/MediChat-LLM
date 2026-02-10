@@ -4,7 +4,20 @@
 
 MediChat-LLM is an advanced chatbot designed specifically for medical professionals and enthusiasts. Utilizing state-of-the-art language models, MediChat-LLM can provide insightful, accurate, and contextually relevant responses to medical inquiries. This project is built to leverage the power of large language models, particularly the Llama 2 model, to create an intelligent assistant that can access and utilize a custom knowledge base derived from medical literature.
 
+## Project Repository
 
+Project repository link: [GitHub - Kushal-Gupta-beep/MediChat-LLM](https://github.com/Kushal-Gupta-beep/MediChat-LLM)
+
+## Screenshots
+![alt text](https://github.com/Kushal-Gupta-beep/MediChat-LLM/blob/main/screenshots/4.png?raw=true)
+## 
+![alt text](https://github.com/Kushal-Gupta-beep/MediChat-LLM/blob/main/screenshots/5.png?raw=true)
+## 
+![alt text](https://github.com/Kushal-Gupta-beep/MediChat-LLM/blob/main/screenshots/6.png?raw=true)
+## 
+![alt text](https://github.com/Kushal-Gupta-beep/MediChat-LLM/blob/main/screenshots/2.png?raw=true)
+## 
+![alt text](https://github.com/Kushal-Gupta-beep/MediChat-LLM/blob/main/screenshots/3.png?raw=true)
 
 ## Setup Instructions
 
@@ -18,7 +31,7 @@ MediChat-LLM is an advanced chatbot designed specifically for medical profession
 1. **Clone the Repository**
 
     ```sh
-    git clone
+    git clone https://github.com/Kushal-Gupta-beep/MediChat-LLM.git
     cd medichat-LLM
     ```
 
